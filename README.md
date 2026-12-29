@@ -81,8 +81,12 @@ Les tableaux de bord seront réalisés avec **Power BI**, à partir des modèles
 
 ## Insights et recommandations
 
-_À compléter à partir du tableau de bord : 3 à 5 constats chiffrés, chacun avec une action proposée._
+## Insights et recommandations
 
+- **Baldwin réalise environ 70 % du CA** (commandes terminées). *Action : identifier ce qui le distingue (volume, panier, gamme) et l’appliquer aux deux autres magasins.*
+- **La hausse du CA vient surtout du panier moyen** : environ 3 600 à 4 300 par trimestre en 2016, contre 4 800 à 5 200 en 2017, pour un nombre de commandes à peu près stable. *Action : proposer des accessoires et des montées en gamme, et chercher à augmenter le nombre de commandes.*
+- **Au T1 2018, les trois magasins progressent** par rapport au T4 2017 : Baldwin +5 %, Santa Cruz +30 %, Rowlett +74 %. *Action : vérifier les produits et les commandes à l’origine de cette hausse avant d’ajuster les stocks.*
+- **Rowlett est le plus petit magasin et ses ventes varient fortement** d’un trimestre à l’autre (de -45 % à +98 %). *Action : le suivre chaque mois et examiner sa clientèle et son stock.*
 ## Limites
 
 - La valeur du stock est estimée au prix catalogue, et non au coût d’achat.
