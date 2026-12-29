@@ -62,6 +62,10 @@ Préfixe commun : `mrt_localbike_dataset__`
 - Tests génériques sur la couche `staging` : `unique` et `not_null` sur les clés, `relationships` entre les tables, `accepted_values` sur le statut de commande.
 - Tests singuliers (dossier `tests/`) : valeurs positives des lignes de commande, remises valides, prix et stocks non négatifs.
 - Documentation des modèles et des colonnes en français et en anglais (`schema.yml`, `mart_documentation.md`).
+  
+## Lineage
+
+<img width="854" height="365" alt="Screenshot 2026-12-29 200601" src="https://github.com/user-attachments/assets/d7c3f3d9-4e90-4bba-b658-0e796878abf3" />
 
 ## Lancer le projet
 
@@ -77,7 +81,8 @@ dbt docs generate
 
 Les tableaux de bord seront réalisés avec **Power BI**, à partir des modèles mart.
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/bbaf32ea-b539-4f17-a2a2-06e8f9ce96b0" />
+<img width="1161" height="657" alt="image" src="https://github.com/user-attachments/assets/29ed9ec2-34f3-4ce3-bcd6-6b0561c512e2" />
+
 
 ## Insights et recommandations
 
