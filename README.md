@@ -77,7 +77,7 @@ dbt docs generate
 
 Les tableaux de bord seront réalisés avec **Power BI**, à partir des modèles mart.
 
-_À compléter : captures d’écran et lien._
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/bbaf32ea-b539-4f17-a2a2-06e8f9ce96b0" />
 
 ## Insights et recommandations
 
