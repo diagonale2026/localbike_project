@@ -83,9 +83,6 @@ Les tableaux de bord seront réalisés avec **Power BI**, à partir des modèles
 
 <img width="1161" height="657" alt="image" src="https://github.com/user-attachments/assets/29ed9ec2-34f3-4ce3-bcd6-6b0561c512e2" />
 
-
-## Insights et recommandations
-
 ## Insights et recommandations
 
 - **Baldwin réalise environ 70 % du CA** (commandes terminées). *Action : identifier ce qui le distingue (volume, panier, gamme) et l’appliquer aux deux autres magasins.*
